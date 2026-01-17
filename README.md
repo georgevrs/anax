@@ -1,0 +1,1 @@
+This is a project to create a simple web application that allows users to create and manage their own tasks.
